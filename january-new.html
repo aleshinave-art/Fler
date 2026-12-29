@@ -1,0 +1,56 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#faf9f6"><title>Fler · Январь 2027</title><link rel="stylesheet" href="style.css?v=3"></head><body>
+<header class="top"><div class="topin"><span class="brand">Fler<span> / </span>studio</span><span class="preview">ЯНВАРЬ 2027 · СОГЛАСОВАНИЕ</span><button class="icon" id="calendarBtn" aria-label="Календарь публикаций"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h2m4 0h2m-8 4h2m4 0h2"/></svg></button></div></header>
+<main>
+<section class="header-choice" aria-label="Варианты шапки профиля">
+  <span>Шапка профиля для согласования</span>
+  <div class="header-options"><a id="option-new" href="january-new.html" aria-current="page">Обновлённая</a><a id="option-old" href="january-old.html">Действующая</a></div>
+</section>
+<section class="profile account-profile" aria-label="Шапка профиля Флёр">
+  <div class="avatar account-avatar"><img src="fleur-avatar.png" alt="Действующий логотип студии Флёр" width="188" height="188"></div>
+  <div class="details">
+    <div class="handle"><strong>fler_atelier</strong><span class="badge" id="variant-label">ПРОЕКТ</span></div>
+    <div id="name-new" class="profile-name">ФЛЁР | Шторы и интерьерный текстиль · Екатеринбург</div>
+    <div id="name-old" class="profile-name" hidden>ШТОРЫ•ТЕКСТИЛЬ•ЕКАТЕРИНБУРГ</div>
+    <div class="stats account-stats"><span><b>491</b> публикаций</span><span><b>621</b> подписчик</span><span><b>625</b> подписок</span></div>
+    <div class="profile-category">Швейное ателье</div>
+    <div class="bio account-bio" id="bio-new">
+      <div>Авторское текстильное оформление интерьеров</div>
+      <div>Шторы • покрывала • подушки • абажуры</div>
+      <div>От эскиза до реализации</div>
+      <div>Для частных и общественных пространств</div>
+    </div>
+    <div class="bio account-bio" id="bio-old" hidden>
+      <div>Дизайнерская студия авторского интерьерного текстиля «Флёр»</div>
+      <div>⚜ ШТОРЫ</div><div>⚜ ПОКРЫВАЛА</div><div>⚜ ДЕКОРАТИВНЫЕ ПОДУШКИ</div>
+      <div>Работаем с…</div>
+    </div>
+    <div class="profile-address" id="address-new">Екатеринбург, ул. Азина, 22/2, оф. 9</div>
+    <div class="profile-address" id="address-old" hidden>Asina, 22/2 of. 9, Yekaterinburg, Sverdlovskaya Oblast', Russia 620027</div>
+    <a class="profile-link" href="https://taplink.cc/fler_atelier" target="_blank" rel="noopener noreferrer">taplink.cc/fler_atelier</a>
+    <p class="snapshot-note">Показатели аккаунта — по скриншоту от 29.12.2026.</p>
+    <p id="old-note" class="snapshot-note" hidden>В действующей шапке последняя строка свёрнута на исходном скриншоте.</p>
+  </div>
+</section>
+<div class="note january-note"><span><b>Январская лента · редакция 2</b> · 4 недели</span><span>8 каруселей · 4 Reels · 24 Stories</span></div>
+<script>
+(function(){
+  const old = false;
+  for(const key of ["name","bio","address"]){
+    document.getElementById(key+"-old").hidden=!old;
+    document.getElementById(key+"-new").hidden=old;
+  }
+  document.getElementById("old-note").hidden=!old;
+  document.getElementById("variant-label").textContent=old?"ДЕЙСТВУЮЩАЯ":"ПРОЕКТ";
+  document.getElementById("option-old").toggleAttribute("aria-current",old);
+  document.getElementById("option-new").toggleAttribute("aria-current",!old);
+  if(old){document.getElementById("option-old").setAttribute("aria-current","page");}else{document.getElementById("option-new").setAttribute("aria-current","page");}
+  document.title="ФЛЁР · Январь 2027 · "+(old?"Действующая шапка":"Обновлённая шапка");
+})();
+</script>
+<section class="story-section"><div class="sectionline"><b>Истории</b><span>24 сторис · нажмите на кружок</span></div><div id="storyRow" class="stories"></div></section>
+<nav class="tabs" aria-label="Разделы ленты"><button data-view="grid" class="active"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg><span>Лента</span></button><button data-view="reels"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M8 3l4 6m4-6 4 6"/><path d="m10 12 5 3-5 3z"/></svg><span>Reels</span></button><button data-view="feed"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="8" rx="1"/><rect x="4" y="15" width="16" height="6" rx="1"/></svg><span>Посты</span></button><button data-view="calendar"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span>По датам</span></button></nav>
+<div class="viewbar"><span id="viewLabel">12 публикаций · новые сверху</span><button id="order" class="subtle">Сначала ранние</button></div>
+<div id="content" class="grid"></div><footer>Fler / Журнал о текстиле<br><small>Январь 2027 · фотографии из архива «Флёр» · страница для согласования, не публикация в Instagram</small></footer></main>
+<div id="overlay" class="overlay" hidden><div class="viewer" role="dialog" aria-modal="true" aria-label="Просмотр публикации" tabindex="-1"><button class="close" id="close" aria-label="Закрыть">×</button><div id="viewerBody"></div></div></div>
+<div id="toast" role="status"></div>
+<script src="data.js?v=2"></script><script src="app.js?v=2"></script></body></html>
